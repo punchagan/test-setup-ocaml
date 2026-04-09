@@ -12,7 +12,7 @@ jobs:
           ocaml-compiler: 4.14
           opam-pin: false
           opam-repositories: |
-            default: https://github.com/punchagan/opam-repository.git#f1c70a26b442142ba1c3bd040bf8621060c94912
+            default: https://github.com/punchagan/opam-repository.git#4a0254bafa5f157c83451d8709b1d3655bc367a6
       - name: Run opam tests
         run: |
           opam --version
